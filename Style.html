@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<head>
+    <title>My styles</title>
+</head>
+<body>
+    <form action="#" method="get" target="_self">
+        <fieldset>
+            <legend>Personal Information</legend>
+ <label for="fname">First Name</label><br>
+        <input type="text" id="fname" name="First-Name" placeholder="Enter your first name" required><br><br>
+        <label for="lname">Last Name</label><br>
+        <input type="text" id="lname" name="Last Name" placeholder="Enter your last name" required><br><br>
+
+         <label for="email">Email-Address</label><br>
+        <input type="text" id="email" name="Email-Address" placeholder="Enter your Email Address"><br><br>
+
+         <label for="tpn">Telephone</label><br>
+        <input type="tel" id="tpn" name="phone-number" placeholder="+234"><br><br>
+
+         <label for="psw">Password</label><br>
+        <input type="password" id="psw" name="password" 
+        placeholder="At least 8 characters" pattern="(?=.* [A-Z])
+        (?=.* [a-z])(?=.* [0-9])(?=.* [&%#@+]).{8,}" 
+        title="password must be 8 characters and more, upper case, number and symbols"><br><br>
+
+         <label>Gender:</label><br>
+        <label for="male">Male</label>
+            <input type="radio" id="male" name="gender" value="male"> <br>    
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="gender" value="female" checked><br><br>
+
+              <label for="age">Age:</label><br>
+        <input type="number" id="age" name="Age"><br><br>
+        </fieldset><br><br>
+       
+        <fieldset>
+            <legend>Fun Questions</legend>
+         <label for="dob">When is your birthday?</label><br>
+        <input type="date" id="dob" name="Date-of-birth"><br><br>
+
+         <label for="social-media">What is your favorite social media platform?</label>
+         <select id="social-media" name="social-media">
+          <option value=""></option>  
+         <option value="instagram">Instagram</option>
+         <option value="facebook">Facebook</option>
+         <option value="tiktok">Tiktok</option>
+         <option value="twitter">Twitter</option>
+         <option value="youtube">YouTube</option>
+         <option value="linkedin">LinkedIn</option></select><br><br>
+
+        <label for="color">What is your favorite color?</label><br>
+        <input type="checkbox" id="purple" name="color" value="purple">
+        <label for="purple">Purple</label>
+        <input type="checkbox" id="red" name="color" value="red">
+        <label for="red">Red</label>
+        <input type="checkbox" id="pink" name="color" value="pink" checked>
+        <label for="pink">Pink</label><br><br>
+
+        <label for="color">What is your favorite color?</label><br>
+        <input type="color" id="color"></fieldset>
+
+        <br><br><label for="comment">What is your experience with our one-on-one session?</label><br>
+        <textarea id="comment" name="comment" 
+        placeholder="leave your feedback here..." cols="40" rows="10"></textarea>
+   
+        <br><br><button><b>Submit</b></button><br><br>
+
+    </form>
+</body>
